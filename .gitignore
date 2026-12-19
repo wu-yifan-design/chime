@@ -1,0 +1,12 @@
+sessions/
+tmp/
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+!examples/**/*.md
